@@ -30,3 +30,4 @@ tests/main
 tests/failmalloc
 compile
 test-driver
+git init
